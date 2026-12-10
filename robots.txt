@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shellplicalm.github.io/war-thunder-vehicle-comparator/sitemap.xml
